@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Перестановки с повторениями</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Перестановки с повторениями</h1>
+        <p>Проект по дискретной математике</p>
+    </header>
+
+    <main>
+
+        <section class="card">
+            <h2>Что такое перестановки с повторениями?</h2>
+            <p>
+                Перестановки с повторениями — это размещение элементов,
+                среди которых есть одинаковые.
+            </p>
+
+            <p class="formula">
+                Формула:
+            </p>
+
+            <p class="big-formula">
+                n! / (n₁! × n₂! × ... × nk!)
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>Пример</h2>
+
+            <p>
+                Сколько различных слов можно составить из слова:
+            </p>
+
+            <h3>МАТЕМАТИКА</h3>
+
+            <p>
+                Буква А повторяется 3 раза, буква М — 2 раза,
+                буква Т — 2 раза.
+            </p>
+
+            <button onclick="showAnswer()">
+                Показать решение
+            </button>
+
+            <div id="answer"></div>
+        </section>
+
+        <section class="card">
+            <h2>Мультимножества</h2>
+
+            <p>
+                Мультимножество — множество, в котором элементы
+                могут повторяться несколько раз.
+            </p>
+
+            <div class="example">
+                <p>
+                    Пример мультимножества:
+                </p>
+
+                <h3>{1,1,2,2,2,3}</h3>
+            </div>
+        </section>
+
+        <section class="card test">
+            <h2>Мини-тест</h2>
+
+            <p>
+                Что допускает мультимножество?
+            </p>
+
+            <button onclick="check('Повторения')">
+                Повторения
+            </button>
+
+            <button onclick="check('Только уникальные')">
+                Только уникальные
+            </button>
+
+            <h3 id="result"></h3>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Выполнила: Садыкова Ирода</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
